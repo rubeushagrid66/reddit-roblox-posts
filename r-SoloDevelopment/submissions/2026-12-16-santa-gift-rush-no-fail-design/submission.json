@@ -16,5 +16,5 @@
   "ai_disclosure": "I'm the only developer, and I used AI tools to help build the game; the screenshots are real gameplay.",
   "created_by": "claude",
   "created_at": "2026-12-16",
-  "notes_for_muse": "Max 2 posts/week in this sub. Use flair Game. Muse: verify the play link opens for a logged-out / non-owner player. Screenshots were captured on 2026-12-16 from a Studio playtest of placeId 94959617170526 (not from the live server): check the published version looks the same. The in-game welcome screen says \"Santa's Wish Express\" while the Roblox title is \"Santa Gift Rush\"; confirm with Naimy before posting."
+  "notes_for_muse": "Max 2 posts/week in this sub. Use flair Game. Muse: verify the play link opens for a logged-out / non-owner player. Screenshots were captured on 2026-12-16 from a Studio playtest of placeId 94959617170526 (not from the live server): check the published version looks the same. The in-game welcome screen was renamed to \"Santa Gift Rush\" and saved as place version 37, but not published yet: do not post until Naimy has published it and the live game shows the new name."
 }
