@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-16T11:07+07:00",
+  "updated_at": "2026-12-16T11:10+07:00",
   "queue": [
-    {
-      "submission": "r-ROBLOXStudio/submissions/2026-12-16-santa-gift-rush-village-launch",
-      "status": "approved"
-    },
     {
       "submission": "r-SoloDevelopment/submissions/2026-12-16-santa-gift-rush-no-fail-design",
       "status": "approved"
@@ -18,6 +14,15 @@
       "game": "santa-gift-rush",
       "title": "[PC] Santa Gift Rush - I made a free Christmas game on my own and would love to know where you get lost",
       "url": "https://www.reddit.com/r/playmygame/comments/1ym092i/pc_santa_gift_rush_i_made_a_free_christmas_game/",
+      "result": "visible"
+    },
+    {
+      "submission": "r-ROBLOXStudio/submissions/2026-12-16-santa-gift-rush-village-launch",
+      "date": "2026-12-16T11:09+07:00",
+      "subreddit": "r/ROBLOXStudio",
+      "game": "santa-gift-rush",
+      "title": "Santa Gift Rush: I made a little Christmas game where you deliver the presents yourself",
+      "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1ym0b0k/santa_gift_rush_i_made_a_little_christmas_game/",
       "result": "visible"
     }
   ],
