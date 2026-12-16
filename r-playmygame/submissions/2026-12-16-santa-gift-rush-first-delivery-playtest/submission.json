@@ -1,0 +1,20 @@
+{
+  "subreddit": "r-playmygame",
+  "game": "santa-gift-rush",
+  "slug": "first-delivery-playtest",
+  "status": "ready",
+  "title": "[PC] Santa Gift Rush - a free Roblox gift-delivery game, looking for feedback on your first delivery",
+  "flair": "[PC] (Roblox)",
+  "post_type": "image",
+  "play_link": "https://www.roblox.com/games/94959617170526",
+  "link_placement": "body",
+  "thumbnail": "thumbnail.png",
+  "thumbnail_source": "real-screenshot",
+  "media": [
+    "media/gameplay-01-mias-house.png"
+  ],
+  "ai_disclosure": "Development was assisted by AI tools; the screenshots are real gameplay.",
+  "created_by": "claude",
+  "created_at": "2026-12-16",
+  "notes_for_muse": "1 post/month/game. Post through the sidebar TEMPLATE FOR POSTS / \"Make A Post\" button and map these fields into it. Platform tag is [PC]; change only if Naimy wants to claim mobile as tested. Muse: verify the play link opens for a logged-out / non-owner player. Screenshots were captured on 2026-12-16 from a Studio playtest of placeId 94959617170526 (not from the live server): check the published version looks the same. The in-game welcome screen says \"Santa's Wish Express\" while the Roblox title is \"Santa Gift Rush\"; confirm with Naimy before posting."
+}
