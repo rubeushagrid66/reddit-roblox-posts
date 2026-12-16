@@ -12,7 +12,7 @@ media:
 ai_disclosure: ""
 ---
 
-My favorite part of this game is tiny: you walk up to a house and see what that kid is wishing for.
+My favorite part of this game is just walking up to a house and seeing what that kid is wishing for.
 
 Then it's on you. Find the gift in town, wrap or build it at the workshop, and walk it back to their door as Santa.
 

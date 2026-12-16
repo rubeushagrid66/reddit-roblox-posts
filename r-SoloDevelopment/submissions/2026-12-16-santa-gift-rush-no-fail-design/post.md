@@ -18,7 +18,7 @@ There's a timer, but it can't beat you. It only gives a bonus. No game over, no 
 
 So a lot of the work went into quiet stuff. Wishlists start with one present and slowly grow to three. The workshop tries not to hand you the same mini-game twice in a row. The difficulty eases or picks up depending on how you've been doing. And the first upgrades are cheap, because I want you to get that "oh, I can buy something already" moment early.
 
-I'll be honest though. Underneath all of it, you're still doing the same four things: peek, collect, make, deliver. I really don't know yet if it stays fun after half an hour, and that's the part I think about most.
+But underneath all of it, you're still doing the same four things: peek, collect, make, deliver. I really don't know yet if it stays fun after half an hour, and that's the part I think about most.
 
 (I'm the only dev and I used AI tools to help build it. The screenshots are real gameplay.)
 
