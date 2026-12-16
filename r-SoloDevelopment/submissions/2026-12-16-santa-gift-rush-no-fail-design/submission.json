@@ -3,7 +3,7 @@
   "game": "santa-gift-rush",
   "slug": "no-fail-design",
   "status": "ready",
-  "title": "Solo dev lesson from Santa Gift Rush: I took out the fail state, so pacing has to do all the work",
+  "title": "I made a Christmas game you can't lose, and that turned out to be the hard part (Santa Gift Rush)",
   "flair": "Game",
   "post_type": "image",
   "play_link": "https://www.roblox.com/games/94959617170526",
@@ -13,7 +13,7 @@
   "media": [
     "media/gameplay-01-toy-shop.png"
   ],
-  "ai_disclosure": "I'm the only developer, and I used AI tools to help build the game; the screenshots are real gameplay.",
+  "ai_disclosure": "I'm the only dev and I used AI tools to help build it. The screenshots are real gameplay.",
   "created_by": "claude",
   "created_at": "2026-12-16",
   "notes_for_muse": "Max 2 posts/week in this sub. Use flair Game. Muse: verify the play link opens for a logged-out / non-owner player. Screenshots were captured on 2026-12-16 from a Studio playtest of placeId 94959617170526 (not from the live server): check the published version looks the same. The in-game welcome screen was renamed to \"Santa Gift Rush\" and saved as place version 37; Naimy says he published it on 2026-12-16. Confirm the live game shows the new name before posting."

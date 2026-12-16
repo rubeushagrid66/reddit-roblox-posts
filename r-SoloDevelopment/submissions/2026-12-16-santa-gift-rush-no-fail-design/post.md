@@ -1,7 +1,7 @@
 ---
 subreddit: r-SoloDevelopment
 game: santa-gift-rush
-title: "Solo dev lesson from Santa Gift Rush: I took out the fail state, so pacing has to do all the work"
+title: "I made a Christmas game you can't lose, and that turned out to be the hard part (Santa Gift Rush)"
 flair: "Game"
 post_type: "image"
 play_link: "https://www.roblox.com/games/94959617170526"
@@ -9,22 +9,19 @@ link_placement: "body"
 thumbnail: "thumbnail.png"
 media:
   - "media/gameplay-01-toy-shop.png"
-ai_disclosure: "I'm the only developer, and I used AI tools to help build the game; the screenshots are real gameplay."
+ai_disclosure: "I'm the only dev and I used AI tools to help build it. The screenshots are real gameplay."
 ---
 
-Santa Gift Rush, the Christmas game I'm making on my own in Roblox, has a timer you can't lose to. It only adds a bonus, and there is no game over.
+I'm making a small Christmas game on my own in Roblox. You're Santa, a kid wishes for something, and you go get it for them.
 
-That moved the whole problem somewhere else. If losing isn't the tension, something else has to make the fifth gift feel different from the first. What I ended up with:
+There's a timer, but it can't beat you. It only gives a bonus. No game over, no "try again". I love that about it, and it also makes me nervous, because once you remove losing, what keeps someone playing to the fifth gift?
 
-- Wishlists start at one item and grow to three as you deliver more
-- The workshop mini-game rotates, so one order doesn't give you the same type twice in a row
-- Mini-game difficulty shifts based on how your recent ones went
-- The first upgrades are cheap on purpose, so you buy something within the first few minutes
+So a lot of the work went into quiet stuff. Wishlists start with one present and slowly grow to three. The workshop tries not to hand you the same mini-game twice in a row. The difficulty eases or picks up depending on how you've been doing. And the first upgrades are cheap, because I want you to get that "oh, I can buy something already" moment early.
 
-The honest limitation: underneath, every delivery is still peek, collect, make, deliver. I don't know yet if four layers of variation are enough to hide that after half an hour.
+I'll be honest though. Underneath all of it, you're still doing the same four things: peek, collect, make, deliver. I really don't know yet if it stays fun after half an hour, and that's the part I think about most.
 
-AI disclosure: I'm the only developer, and I used AI tools to help build the game; the screenshots are real gameplay.
+(I'm the only dev and I used AI tools to help build it. The screenshots are real gameplay.)
 
-Play it free: https://www.roblox.com/games/94959617170526
+It's free if you want to see it: https://www.roblox.com/games/94959617170526
 
-For other solos who have made a no-fail or "cozy" game: what did you use for tension once losing was off the table?
+If you've made something cozy or no-fail, I'd love to know how you handled this. What made people stay when there was nothing to lose?
