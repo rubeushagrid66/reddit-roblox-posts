@@ -1,0 +1,20 @@
+{
+  "subreddit": "r-ROBLOXStudio",
+  "game": "cop-simulator",
+  "slug": "launch-post",
+  "status": "draft",
+  "title": "",
+  "flair": "",
+  "post_type": "image",
+  "play_link": "",
+  "link_placement": "body",
+  "thumbnail": "thumbnail.png",
+  "thumbnail_source": "real-screenshot",
+  "media": [
+    "media/gameplay-01.png"
+  ],
+  "ai_disclosure": "",
+  "created_by": "claude",
+  "created_at": "2026-12-16",
+  "notes_for_muse": "Anything Muse must check before posting."
+}
