@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-16T11:10+07:00",
-  "queue": [
-    {
-      "submission": "r-SoloDevelopment/submissions/2026-12-16-santa-gift-rush-no-fail-design",
-      "status": "approved"
-    }
-  ],
+  "updated_at": "2026-12-16T11:15+07:00",
+  "queue": [],
   "posted": [
     {
       "submission": "r-playmygame/submissions/2026-12-16-santa-gift-rush-first-delivery-playtest",
@@ -24,12 +19,21 @@
       "title": "Santa Gift Rush: I made a little Christmas game where you deliver the presents yourself",
       "url": "https://www.reddit.com/r/ROBLOXStudio/comments/1ym0b0k/santa_gift_rush_i_made_a_little_christmas_game/",
       "result": "visible"
+    },
+    {
+      "submission": "r-SoloDevelopment/submissions/2026-12-16-santa-gift-rush-no-fail-design",
+      "date": "2026-12-16T11:14+07:00",
+      "subreddit": "r/SoloDevelopment",
+      "game": "santa-gift-rush",
+      "title": "I made a Christmas game you can't lose, and that turned out to be the hard part (Santa Gift Rush)",
+      "url": "https://www.reddit.com/r/SoloDevelopment/comments/1ym0e9e/i_made_a_christmas_game_you_cant_lose_and_that/",
+      "result": "visible"
     }
   ],
   "rejected": [],
   "frequency": {
     "r-playmygame": "2026-12-16",
-    "r-SoloDevelopment": null,
+    "r-SoloDevelopment": "2026-12-16",
     "r-IndieGaming": null,
     "r-indiegames": null
   }
