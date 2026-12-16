@@ -1,0 +1,20 @@
+{
+  "subreddit": "r-ROBLOXStudio",
+  "game": "santa-gift-rush",
+  "slug": "village-launch",
+  "status": "ready",
+  "title": "Santa Gift Rush: read a kid's wish, grab the gift, wrap it in a mini-game, deliver it yourself",
+  "flair": "Creation",
+  "post_type": "image",
+  "play_link": "https://www.roblox.com/games/94959617170526",
+  "link_placement": "body",
+  "thumbnail": "thumbnail.png",
+  "thumbnail_source": "real-screenshot",
+  "media": [
+    "media/gameplay-01-town-square.png"
+  ],
+  "ai_disclosure": "",
+  "created_by": "claude",
+  "created_at": "2026-12-16",
+  "notes_for_muse": "No AI imagery: thumbnail is a crop of a real playtest screenshot plus text overlay. This sub bans AI-generated content (Rule 6) and the game was developed with AI assistance: Naimy should decide whether the game itself is safe under that rule before approving. \"Creation\" flair comes from the repo template; confirm it exists. Muse: verify the play link opens for a logged-out / non-owner player. Screenshots were captured on 2026-12-16 from a Studio playtest of placeId 94959617170526 (not from the live server): check the published version looks the same. The in-game welcome screen says \"Santa's Wish Express\" while the Roblox title is \"Santa Gift Rush\"; confirm with Naimy before posting."
+}
