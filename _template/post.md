@@ -14,6 +14,10 @@ ai_disclosure: "Solo dev; development assisted by AI tools. Screenshots are real
 
 Final article text exactly as it should appear on Reddit. No placeholders.
 
+Blank line between every paragraph, section, list, and the play link. Never a wall of text with paragraphs stuck together.
+
+Second paragraph, separated by a blank line like this.
+
 ## first_comment
 
 Only if link_placement is first-comment: exact comment text Muse posts immediately after the post, including the play link.

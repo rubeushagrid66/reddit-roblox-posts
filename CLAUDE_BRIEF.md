@@ -27,6 +27,7 @@ Both games: English UI, international audience, solo developer (Naimy / Enzi Stu
 5. One article per submission folder, written for that subreddit. Never copy the same text to multiple subreddits; different angle, title and opening each time.
 6. Check `STATUS.md` before writing: respect frequency limits (r/playmygame 1/month/game, r/SoloDevelopment 2/week, r/IndieGaming 1 self-promo/2 weeks, r/indiegames 2/week) and do not duplicate a post already made.
 7. Do not edit `STATUS.md`, `status.json`, or any `RULES.md`. Your write area is `<subreddit>/submissions/` only.
+8. **Paragraph spacing always:** put a blank line between every paragraph, section heading, list, and the play link. Never submit a wall of text with paragraphs stuck together. Short paragraphs (1-3 sentences) with breathing room between them, in post.md exactly as it should render on Reddit.
 
 ## Thumbnail spec
 
